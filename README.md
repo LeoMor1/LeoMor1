@@ -6,10 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=E0E1DD&center=true&vCenter=true&width=650&lines=AI+scientist+%7C+Master%27s+in+AI;On+my+way+to+a+PhD+in+applied+AI+for+robotics" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=LeoMor1&label=profile+views&color=ffb21e&style=flat-square" alt="Profile views" />
-</p>
-
 ---
 
 <h3 align="center">Languages</h3>
