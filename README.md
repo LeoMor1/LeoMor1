@@ -12,7 +12,7 @@
 
 ---
 
-<h3 align="center">🛠️ Languages</h3>
+<h3 align="center">Languages</h3>
 
 <div align="center">
 
@@ -20,7 +20,7 @@
 
 </div>
 
-<h3 align="center">🎯 This Year's Focus</h3>
+<h3 align="center">This Year's Focus</h3>
 
 <div align="center">
 
@@ -30,7 +30,7 @@
 
 ---
 
-<h3 align="center">📊 Activity</h3>
+<h3 align="center">Activity</h3>
 
 <div align="center">
 
@@ -61,7 +61,7 @@
 
 ---
 
-<h3 align="center">📬 Contact</h3>
+<h3 align="center">Contact</h3>
 
 <div align="center">
 
