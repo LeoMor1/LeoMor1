@@ -30,7 +30,6 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=LeoMor1&show_icons=true&hide_border=true&bg_color=12141a&title_color=ffb21e&text_color=f3f4f6&icon_color=ff5f45&ring_color=ffb21e" height="170" alt="GitHub stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeoMor1&layout=compact&langs_count=6&hide_border=true&border_radius=14&bg_color=12141a&title_color=ffb21e&text_color=f3f4f6" height="170" alt="Most used languages" />
 
 </div>
