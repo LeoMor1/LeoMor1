@@ -1,53 +1,84 @@
 <!--
-  LAYOUT D · SPLIT PROFILE CARD
-  Left column = identity card, right column = story. A 3D skyline closes the page.
-  Palette : graphite + coral + sand.
-  Embeds  : GitHub avatar, shields.io, 3D contribution skyline (Action), self-generated metrics, collapsible tech stack.
+  LAYOUT A · BENTO GRID
+  Palette : deep navy + teal + amber (matches assets/hero.svg)
+  Embeds  : custom animated SVG hero, native Mermaid, GitHub alerts, 3D contribution skyline,
+            self-generated metrics card, teal snake. Everything is rendered by GitHub or by your own Actions.
 -->
+
+<div align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Leo Morin, AI scientist working on robotics" />
+</div>
+
+<br/>
 
 <table>
   <tr>
-    <td width="28%" valign="top" align="center">
-      <br/>
-      <img src="https://github.com/LeoMor1.png?size=300" width="170" alt="Leo Morin" />
-      <br/><br/>
-      <h2>Leo Morin</h2>
-      <sub>AI scientist<br/>Robotics</sub>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Master's-in%20AI-fb7185?style=flat-square&labelColor=111827" alt="Master's in AI" /><br/>
-      <img src="https://img.shields.io/badge/Next-PhD-fb7185?style=flat-square&labelColor=111827" alt="Next: PhD" /><br/>
-      <img src="https://img.shields.io/badge/Focus-Robot%20learning-e7e5e4?style=flat-square&labelColor=111827" alt="Focus" />
-      <br/><br/>
-      <a href="https://www.linkedin.com/in/leo-morin-1b2476296/"><img src="https://img.shields.io/badge/LinkedIn-111827?style=flat-square&logo=linkedin&logoColor=fb7185" alt="LinkedIn" /></a><br/>
-      <a href="mailto:leo.morinjung@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=fb7185" alt="Email" /></a>
-      <br/><br/>
+    <td width="33%" valign="top">
+      <sub><b>NOW</b></sub><br/><br/>
+      <b>Master's in AI</b><br/>
+      <sub>Building the foundations: learning, perception and control.</sub>
     </td>
-    <td width="72%" valign="top">
-
-### Hi, I'm Leo.
-
-I build machine learning that is meant to leave the screen. Right now that means a Master's in AI. Next it means a PhD in applied AI for robotics, working on systems that perceive, decide and act in the real world.
-
-What keeps me interested is the gap between a model that scores well and a machine that actually works: noisy sensors, delays, friction and everything else a benchmark politely ignores.
-
-**This year I'm focused on**
-
-- **PyTorch** for learning
-- **Pandas** for making sense of data
-- **ROS** for putting it all on a robot
-
-**I write code in** Python, C, C++, Rust and Java.
-
-> [!TIP]
-> Working on learning-based robotics? I'd like to hear about it.
-
-</td>
+    <td width="33%" valign="top">
+      <sub><b>NEXT</b></sub><br/><br/>
+      <b>PhD in applied AI for robotics</b><br/>
+      <sub>Taking models from benchmarks to real hardware.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <sub><b>THIS YEAR</b></sub><br/><br/>
+      <b>PyTorch · Pandas · ROS</b><br/>
+      <sub>The toolbox for learning from robot data.</sub>
+    </td>
   </tr>
 </table>
 
 <br/>
 
+## What I'm after
+
+I care about the moment a model leaves the notebook and meets a physical machine: noisy sensors, imperfect actuators, hard real-time budgets and a world that does not repeat the training set. I'm building the machine learning foundations now, and I'm heading toward a PhD where those ideas get tested on hardware rather than only on benchmarks.
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0f766e','primaryTextColor':'#ffffff','primaryBorderColor':'#2dd4bf','lineColor':'#f59e0b','fontSize':'15px'}}}%%
+flowchart LR
+    S[Sensors] --> P[Perception]
+    P --> L[Learned policy]
+    L --> C[Control]
+    C --> A[Actuators]
+    A --> W((Real world))
+    W -. feedback .-> S
+```
+
+> [!NOTE]
+> If you work on learning-based robotics, I'd be glad to talk. Email is the fastest way to reach me.
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## Toolbox
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <sub><b>LANGUAGES</b></sub><br/><br/>
+      <img src="https://skillicons.dev/icons?i=python,c,cpp,rust,java&theme=dark" alt="Python, C, C++, Rust, Java" />
+    </td>
+    <td width="50%" valign="top" align="center">
+      <sub><b>FOCUS</b></sub><br/><br/>
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch,pandas,ros&theme=dark" alt="PyTorch, Pandas, ROS" />
+    </td>
+  </tr>
+</table>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## Activity
+
+<!-- These images are produced by .github/workflows/profile.yml. They appear after the first run. -->
+
 <div align="center">
+
+<img src="./github-metrics.svg" width="100%" alt="GitHub metrics" />
+
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
@@ -56,25 +87,26 @@ What keeps me interested is the gap between a model that scores well and a machi
 
 <br/>
 
-<img src="./github-metrics.svg" width="100%" alt="GitHub metrics" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeoMor1/LeoMor1/output/snake-teal.svg" />
+  <img src="https://raw.githubusercontent.com/LeoMor1/LeoMor1/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake" />
+</picture>
 
 </div>
 
-<br/>
-
-<details>
-<summary><b>Full tech stack</b></summary>
+<!--
+## Selected work
+Add 3 to 5 projects here once you want them on display: one line each, "what it does + who it's for".
+- **[repo-name](https://github.com/LeoMor1/repo-name)**: one-line description.
+-->
 
 <br/>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,rust,java,linux,git,docker&theme=dark" alt="Languages and tools" />
-<br/><br/>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch,pandas,ros&theme=dark" alt="Focus" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leo-morin-1b2476296/)
+[![Email](https://img.shields.io/badge/Email-f59e0b?style=for-the-badge&logo=gmail&logoColor=0a1020)](mailto:leo.morinjung@gmail.com)
+
+<sub>Last updated December 2026</sub>
 
 </div>
-
-</details>
-
-<!-- The 3D skyline and the metrics card are generated by .github/workflows/profile.yml (run it once). -->
