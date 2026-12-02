@@ -1,72 +1,80 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1b2a,50:1b263b,100:415a77&text=Leo%20Morin&fontSize=48&fontAlignY=40&desc=AI%20Scientist%20%C2%B7%20Robotics&descAlignY=57&descSize=20&fontColor=ffffff&animation=fadeIn" width="100%" alt="Banner" />
-</p>
+<!--
+  LAYOUT D · SPLIT PROFILE CARD
+  Left column = identity card, right column = story. A 3D skyline closes the page.
+  Palette : graphite + coral + sand.
+  Embeds  : GitHub avatar, shields.io, 3D contribution skyline (Action), self-generated metrics, collapsible tech stack.
+-->
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=E0E1DD&center=true&vCenter=true&width=650&lines=AI+scientist+%7C+Master%27s+in+AI;On+my+way+to+a+PhD+in+applied+AI+for+robotics" alt="Typing SVG" />
-</p>
+<table>
+  <tr>
+    <td width="28%" valign="top" align="center">
+      <br/>
+      <img src="https://github.com/LeoMor1.png?size=300" width="170" alt="Leo Morin" />
+      <br/><br/>
+      <h2>Leo Morin</h2>
+      <sub>AI scientist<br/>Robotics</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Master's-in%20AI-fb7185?style=flat-square&labelColor=111827" alt="Master's in AI" /><br/>
+      <img src="https://img.shields.io/badge/Next-PhD-fb7185?style=flat-square&labelColor=111827" alt="Next: PhD" /><br/>
+      <img src="https://img.shields.io/badge/Focus-Robot%20learning-e7e5e4?style=flat-square&labelColor=111827" alt="Focus" />
+      <br/><br/>
+      <a href="https://www.linkedin.com/in/leo-morin-1b2476296/"><img src="https://img.shields.io/badge/LinkedIn-111827?style=flat-square&logo=linkedin&logoColor=fb7185" alt="LinkedIn" /></a><br/>
+      <a href="mailto:leo.morinjung@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=fb7185" alt="Email" /></a>
+      <br/><br/>
+    </td>
+    <td width="72%" valign="top">
 
----
+### Hi, I'm Leo.
 
-<h3 align="center">Languages</h3>
+I build machine learning that is meant to leave the screen. Right now that means a Master's in AI. Next it means a PhD in applied AI for robotics, working on systems that perceive, decide and act in the real world.
 
-<div align="center">
+What keeps me interested is the gap between a model that scores well and a machine that actually works: noisy sensors, delays, friction and everything else a benchmark politely ignores.
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,rust,java&theme=dark" alt="Languages" />
+**This year I'm focused on**
 
-</div>
+- **PyTorch** for learning
+- **Pandas** for making sense of data
+- **ROS** for putting it all on a robot
 
-<h3 align="center">This Year's Focus</h3>
+**I write code in** Python, C, C++, Rust and Java.
 
-<div align="center">
+> [!TIP]
+> Working on learning-based robotics? I'd like to hear about it.
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch,pandas,ros&theme=dark" alt="This year's focus: PyTorch, Pandas, ROS" />
+</td>
+  </tr>
+</table>
 
-</div>
-
----
-
-<h3 align="center">Activity</h3>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeoMor1&layout=compact&langs_count=6&hide_border=true&border_radius=14&bg_color=12141a&title_color=ffb21e&text_color=f3f4f6" height="170" alt="Most used languages" />
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=LeoMor1&hide_border=true&border_radius=14&background=12141a&ring=ff5f45&fire=ffb21e&currStreakNum=f3f4f6&sideNums=f3f4f6&currStreakLabel=ffb21e&sideLabels=9aa3b2&dates=5d6573" height="170" alt="Contribution streak" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=LeoMor1&bg_color=12141a&color=f3f4f6&line=ffb21e&point=ff5f45&area=true&area_color=ff5f45&hide_border=true" width="100%" alt="Contribution graph" />
-
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeoMor1/LeoMor1/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeoMor1/LeoMor1/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/LeoMor1/LeoMor1/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake animation" />
-  </picture>
-</div>
-
----
-
-<h3 align="center">Contact</h3>
+<br/>
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leo-morin-1b2476296/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leo.morinjung@gmail.com)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
+  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution skyline" />
+</picture>
+
+<br/>
+
+<img src="./github-metrics.svg" width="100%" alt="GitHub metrics" />
 
 </div>
+
+<br/>
+
+<details>
+<summary><b>Full tech stack</b></summary>
+
+<br/>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0d1b2a,50:1b263b,100:415a77&section=footer" width="100%" alt="Footer" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,rust,java,linux,git,docker&theme=dark" alt="Languages and tools" />
+<br/><br/>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch,pandas,ros&theme=dark" alt="Focus" />
 
 </div>
+
+</details>
+
+<!-- The 3D skyline and the metrics card are generated by .github/workflows/profile.yml (run it once). -->
