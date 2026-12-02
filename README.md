@@ -33,21 +33,6 @@
 
 <br/>
 
-## What I'm after
-
-I care about the moment a model leaves the notebook and meets a physical machine: noisy sensors, imperfect actuators, hard real-time budgets and a world that does not repeat the training set. I'm building the machine learning foundations now, and I'm heading toward a PhD where those ideas get tested on hardware rather than only on benchmarks.
-
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0f766e','primaryTextColor':'#ffffff','primaryBorderColor':'#2dd4bf','lineColor':'#f59e0b','fontSize':'15px'}}}%%
-flowchart LR
-    S[Sensors] --> P[Perception]
-    P --> L[Learned policy]
-    L --> C[Control]
-    C --> A[Actuators]
-    A --> W((Real world))
-    W -. feedback .-> S
-```
-
 > [!NOTE]
 > If you work on learning-based robotics, I'd be glad to talk. Email is the fastest way to reach me.
 
@@ -76,10 +61,6 @@ flowchart LR
 
 <div align="center">
 
-<img src="./github-metrics.svg" width="100%" alt="GitHub metrics" />
-
-<br/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
   <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution skyline" />
@@ -91,6 +72,10 @@ flowchart LR
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeoMor1/LeoMor1/output/snake-teal.svg" />
   <img src="https://raw.githubusercontent.com/LeoMor1/LeoMor1/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake" />
 </picture>
+
+<br/>
+
+<img src="./github-metrics.svg" width="100%" alt="GitHub metrics" />
 
 </div>
 
