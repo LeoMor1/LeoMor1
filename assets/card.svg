@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-label="A collectible trading card for Leo Morin, AI scientist in robotics. Moves: Backprop and Sim-to-Real. Next to it: Master's in AI today, PhD in applied AI for robotics next. Collection: PyTorch, Pandas, ROS.">
+<title>Leo Morin · trading card</title>
+<defs>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fde68a"/><stop offset=".35" stop-color="#f59e0b"/><stop offset=".65" stop-color="#fde68a"/><stop offset="1" stop-color="#d97706"/>
+  </linearGradient>
+  <linearGradient id="art" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0e7490"/><stop offset=".55" stop-color="#312e81"/><stop offset="1" stop-color="#581c87"/>
+  </linearGradient>
+  <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#93c5fd"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="bg" cx=".25" cy=".5" r=".9"><stop offset="0" stop-color="#1e1b4b"/><stop offset="1" stop-color="#050816"/></radialGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#94a3b8" opacity=".16"/></pattern>
+  <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000" flood-opacity=".55"/></filter>
+  <clipPath id="cardclip"><rect x="70" y="40" width="440" height="620" rx="28"/></clipPath>
+  <clipPath id="canvas"><rect width="1200" height="700" rx="26"/></clipPath>
+</defs>
+<style>
+  .float{animation:float 6s ease-in-out infinite}
+  .shine{animation:sweep 5.5s ease-in-out infinite}
+  .blink{transform-box:fill-box;transform-origin:center;animation:blink 4.2s infinite}
+  .ant{animation:pulse 1.6s ease-in-out infinite}
+  .circ{stroke-dasharray:6 10;animation:march 5s linear infinite}
+  .sp{animation:twinkle 3s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  @keyframes sweep{0%{transform:translateX(-300px) skewX(-18deg)}55%,100%{transform:translateX(640px) skewX(-18deg)}}
+  @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+  @keyframes pulse{50%{opacity:.3}}
+  @keyframes march{to{stroke-dashoffset:-64}}
+  @keyframes twinkle{0%,100%{opacity:.15}50%{opacity:1}}
+</style>
+<g clip-path="url(#canvas)">
+  <rect width="1200" height="700" fill="url(#bg)"/>
+  <rect width="1200" height="700" fill="url(#grid)"/>
+  <circle cx="290.0" cy="350.0" r="230" fill="#6366f1" opacity=".35" filter="url(#blur)"/>
+
+  <!-- sparkles -->
+  <g class="sp" style="animation-delay:-0.2s" transform="translate(46,120) scale(1)"><path d="M0,-10 L2.5,-2.5 L10,0 L2.5,2.5 L0,10 L-2.5,2.5 L-10,0 L-2.5,-2.5 Z" fill="#fde68a"/></g><g class="sp" style="animation-delay:-1.4s" transform="translate(540,70) scale(0.8)"><path d="M0,-10 L2.5,-2.5 L10,0 L2.5,2.5 L0,10 L-2.5,2.5 L-10,0 L-2.5,-2.5 Z" fill="#fde68a"/></g><g class="sp" style="animation-delay:-2.1s" transform="translate(552,610) scale(1)"><path d="M0,-10 L2.5,-2.5 L10,0 L2.5,2.5 L0,10 L-2.5,2.5 L-10,0 L-2.5,-2.5 Z" fill="#fde68a"/></g><g class="sp" style="animation-delay:-0.9s" transform="translate(40,560) scale(0.7)"><path d="M0,-10 L2.5,-2.5 L10,0 L2.5,2.5 L0,10 L-2.5,2.5 L-10,0 L-2.5,-2.5 Z" fill="#fde68a"/></g><g class="sp" style="animation-delay:-1.1s" transform="translate(1120,90) scale(1)"><path d="M0,-10 L2.5,-2.5 L10,0 L2.5,2.5 L0,10 L-2.5,2.5 L-10,0 L-2.5,-2.5 Z" fill="#fde68a"/></g><g class="sp" style="animation-delay:-2.4s" transform="translate(1150,610) scale(0.8)"><path d="M0,-10 L2.5,-2.5 L10,0 L2.5,2.5 L0,10 L-2.5,2.5 L-10,0 L-2.5,-2.5 Z" fill="#fde68a"/></g>
+
+  <!-- ============ THE CARD ============ -->
+  <g class="float"><g filter="url(#shadow)">
+    <rect x="70" y="40" width="440" height="620" rx="28" fill="url(#gold)"/>
+    <rect x="82" y="52" width="416" height="596" rx="20" fill="#0f172a"/>
+
+    <!-- header -->
+    <text x="102" y="84" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2.5" fill="#fbbf24">STAGE 1 · MASTER'S IN AI</text>
+    <text x="102" y="120" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" fill="#fff">Leo Morin</text>
+    <circle cx="454" cy="102" r="24" fill="url(#art)" stroke="#fbbf24" stroke-width="2"/>
+    <text x="454" y="109" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="18" fill="#fff">AI</text>
+
+    <!-- art window -->
+    <rect x="102" y="138" width="376" height="240" rx="12" fill="url(#art)" stroke="#fbbf24" stroke-opacity=".8"/>
+    <g fill="none" stroke="#67e8f9" stroke-opacity=".5" stroke-width="1.5">
+      <path class="circ" d="M114,340 H180 V290 H240"/>
+      <path class="circ" d="M466,160 V210 H400 V255"/>
+      <path class="circ" d="M114,180 H160 V230"/>
+      <path class="circ" d="M466,360 H410 V330"/>
+    </g>
+    <!-- robot -->
+    <g transform="translate(290.0,258)">
+      <line x1="0" y1="-62" x2="0" y2="-84" stroke="#67e8f9" stroke-width="3"/>
+      <circle class="ant" cx="0" cy="-90" r="7" fill="#fbbf24"/>
+      <rect x="-14" y="42" width="28" height="14" fill="#334155"/>
+      <rect x="-52" y="56" width="104" height="30" rx="12" fill="#1e293b" stroke="#67e8f9" stroke-opacity=".7"/>
+      <rect x="-72" y="-14" width="12" height="40" rx="5" fill="#334155"/>
+      <rect x="60" y="-14" width="12" height="40" rx="5" fill="#334155"/>
+      <rect x="-60" y="-62" width="120" height="106" rx="24" fill="#1e293b" stroke="#67e8f9" stroke-width="2"/>
+      <rect class="blink" x="-36" y="-30" width="26" height="22" rx="11" fill="#22d3ee"/>
+      <rect class="blink" x="10" y="-30" width="26" height="22" rx="11" fill="#22d3ee"/>
+      <path d="M-22,14 Q0,28 22,14" fill="none" stroke="#fbbf24" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- info strip -->
+    <rect x="102" y="388" width="376" height="22" rx="6" fill="#1e293b"/>
+    <text x="290.0" y="403" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-style="italic" fill="#94a3b8">Robot learner. Evolves from curiosity.</text>
+
+    <!-- moves -->
+    <circle cx="120" cy="446" r="14" fill="#fb7185"/><circle cx="120" cy="446" r="5" fill="#0f172a"/>
+    <text x="148" y="444" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="800" fill="#fff">Backprop</text>
+    <text x="148" y="464" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8">Learns from every mistake, one epoch at a time.</text>
+    <line x1="102" y1="486" x2="478" y2="486" stroke="#334155"/>
+    <circle cx="120" cy="522" r="14" fill="#22d3ee"/><circle cx="120" cy="522" r="5" fill="#0f172a"/>
+    <text x="148" y="520" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="800" fill="#fff">Sim-to-Real</text>
+    <text x="148" y="540" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8">Takes what worked in simulation and makes it</text>
+    <text x="148" y="556" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8">survive the lab floor.</text>
+    <line x1="102" y1="574" x2="478" y2="574" stroke="#334155"/>
+
+    <!-- stats row -->
+    <g font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#64748b" letter-spacing="1.5">
+      <text x="104" y="596">WEAKNESS</text><text x="238" y="596">RESISTANCE</text><text x="376" y="596">RETREAT</text></g>
+    <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#e2e8f0" font-weight="600">
+      <text x="104" y="614">Slippery floors</text><text x="238" y="614">Noisy data</text><text x="376" y="614">Coffee</text></g>
+    <text x="290.0" y="634" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#475569">Illus. Leo Morin · 2026 · Master's in AI → PhD in robotics</text>
+
+    <!-- holo sweep -->
+    <g clip-path="url(#cardclip)"><rect class="shine" x="70" y="20" width="150" height="660" fill="url(#shine)"/></g>
+  </g></g>
+
+  <!-- ============ RIGHT SIDE ============ -->
+  <text x="600" y="150" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="5" fill="#fbbf24">TRADING CARD · EDITION 2026</text>
+  <text x="598" y="232" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="80" font-weight="800" fill="url(#name)">Leo Morin</text>
+  <text x="600" y="280" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="26" fill="#7dd3fc">AI scientist · Robotics</text>
+
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#cbd5e1">
+    <text x="600" y="340">I build machine learning that is meant to leave the screen:</text>
+    <text x="600" y="368">systems that perceive, decide and act in the real world.</text>
+    <text x="600" y="412" fill="#fff" font-weight="700">Master's in AI today. PhD in applied AI for robotics next.</text>
+  </g>
+
+  <text x="600" y="470" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="3" fill="#64748b">ON THE SHELF THIS YEAR</text>
+  <rect x="600" y="484" width="91" height="34" rx="17.0" fill="#0b1226" stroke="#fb7185" stroke-width="1.5"/><circle cx="614" cy="501.0" r="3.5" fill="#fb7185"/><text x="626" y="505.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">PyTorch</text><rect x="702.8" y="484" width="82" height="34" rx="17.0" fill="#0b1226" stroke="#a78bfa" stroke-width="1.5"/><circle cx="716.8" cy="501.0" r="3.5" fill="#a78bfa"/><text x="728.8" y="505.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Pandas</text><rect x="797.1999999999999" y="484" width="58" height="34" rx="17.0" fill="#0b1226" stroke="#22d3ee" stroke-width="1.5"/><circle cx="811.1999999999999" cy="501.0" r="3.5" fill="#22d3ee"/><text x="823.1999999999999" y="505.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">ROS</text>
+
+  <text x="600" y="560" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="3" fill="#64748b">WRITTEN IN</text>
+  <rect x="600" y="574" width="76" height="30" rx="15.0" fill="#0b1226" stroke="#60a5fa" stroke-width="1.5"/><circle cx="614" cy="589.0" r="3.5" fill="#60a5fa"/><text x="626" y="593.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Python</text><rect x="685.6800000000001" y="574" width="58" height="30" rx="15.0" fill="#0b1226" stroke="#94a3b8" stroke-width="1.5"/><circle cx="699.6800000000001" cy="589.0" r="3.5" fill="#94a3b8"/><text x="711.6800000000001" y="593.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">C</text><rect x="753.6800000000001" y="574" width="58" height="30" rx="15.0" fill="#0b1226" stroke="#f472b6" stroke-width="1.5"/><circle cx="767.6800000000001" cy="589.0" r="3.5" fill="#f472b6"/><text x="779.6800000000001" y="593.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">C++</text><rect x="821.6800000000001" y="574" width="61" height="30" rx="15.0" fill="#0b1226" stroke="#fb923c" stroke-width="1.5"/><circle cx="835.6800000000001" cy="589.0" r="3.5" fill="#fb923c"/><text x="847.6800000000001" y="593.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Rust</text><rect x="892.8000000000001" y="574" width="61" height="30" rx="15.0" fill="#0b1226" stroke="#f87171" stroke-width="1.5"/><circle cx="906.8000000000001" cy="589.0" r="3.5" fill="#f87171"/><text x="918.8000000000001" y="593.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Java</text>
+</g>
+<rect x=".5" y=".5" width="1199" height="699" rx="26" fill="none" stroke="#1e293b"/>
+</svg>

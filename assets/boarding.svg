@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-label="A boarding pass. Passenger: Morin, Leo. From: Master's in AI. To: PhD in applied AI for robotics. Flight: ML-2026. Baggage: PyTorch, Pandas, ROS. Languages: Python, C, C++, Rust, Java.">
+<title>Boarding pass · Leo Morin</title>
+<defs>
+  <linearGradient id="band" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0f2fe"/><stop offset="1" stop-color="#f8fafc"/></linearGradient>
+  <mask id="ticket">
+    <rect width="1200" height="430" rx="26" fill="#fff"/>
+    <circle cx="860" cy="0" r="22" fill="#000"/>
+    <circle cx="860" cy="430" r="22" fill="#000"/>
+  </mask>
+  <clipPath id="clipL"><rect width="860" height="430"/></clipPath>
+</defs>
+<style>
+  .sans{font-family:ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}
+  .lbl{font-family:ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-size:11px;letter-spacing:2.5px;fill:#64748b}
+  .val{font-family:ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;font-weight:800;fill:#0f172a}
+  .plane{animation:fly 7s ease-in-out infinite}
+  .trail{stroke-dasharray:4 9;animation:dash 1.4s linear infinite}
+  .pulse{animation:pulse 1.8s ease-in-out infinite}
+  .stamp{transform-box:fill-box;transform-origin:center;animation:stamp 6s ease-in-out infinite}
+  @keyframes fly{0%{transform:translateX(0)}100%{transform:translateX(0)}}
+  @keyframes dash{to{stroke-dashoffset:-26}}
+  @keyframes pulse{50%{opacity:.3}}
+  @keyframes stamp{0%,60%{opacity:0;transform:rotate(-14deg) scale(1.6)}70%,95%{opacity:.9;transform:rotate(-14deg) scale(1)}100%{opacity:0;transform:rotate(-14deg) scale(1)}}
+  @keyframes move{from{offset-distance:0%}to{offset-distance:100%}}
+  .glide{animation:glide 7s ease-in-out infinite}
+  @keyframes glide{0%,100%{transform:translate(0,0)}50%{transform:translate(8px,-4px)}}
+</style>
+
+<g mask="url(#ticket)">
+  <rect width="1200" height="430" fill="#f8fafc"/>
+  <!-- main part -->
+  <rect width="860" height="430" fill="url(#sky)"/>
+  <rect width="860" height="74" fill="url(#band)"/>
+  <text class="sans" x="40" y="46" font-size="22" font-weight="800" fill="#fff" letter-spacing="1">LEARNING AIRLINES</text>
+  <text class="mono" x="820" y="45" font-size="14" letter-spacing="4" fill="#e0f2fe" text-anchor="end">BOARDING PASS</text>
+
+  <!-- passenger -->
+  <text class="lbl" x="40" y="116">PASSENGER</text>
+  <text class="val" x="40" y="160" font-size="42">MORIN / LEO</text>
+  <text class="lbl" x="400" y="116">ROLE</text>
+  <text class="val" x="400" y="160" font-size="28">AI SCIENTIST</text>
+
+  <!-- route -->
+  <text class="lbl" x="40" y="214">FROM · NOW</text>
+  <text class="val" x="40" y="258" font-size="30">MASTER'S IN AI</text>
+  <text class="lbl" x="520" y="214">TO · NEXT</text>
+  <text class="val" x="520" y="258" font-size="30">PHD · ROBOTICS</text>
+
+  <!-- flight path -->
+  <path class="trail" d="M 330 244 C 380 244 430 244 490 244" fill="none" stroke="#6366f1" stroke-width="3"/>
+  <circle cx="330" cy="244" r="6" fill="#0ea5e9"/>
+  <g class="glide"><g transform="translate(418,244) rotate(0)">
+    <path d="M -22,0 L 6,-5 L 12,-20 L 17,-20 L 15,-4 L 24,-1 L 24,2 L 15,4 L 17,20 L 12,20 L 6,5 Z" fill="#0f172a"/>
+  </g></g>
+  <circle class="pulse" cx="498" cy="244" r="6" fill="#6366f1"/>
+
+  <!-- details -->
+  <line x1="40" y1="288" x2="820" y2="288" stroke="#cbd5e1" stroke-dasharray="3 5"/>
+  <text class="lbl" x="40" y="318">FLIGHT</text><text class="val" x="40" y="348" font-size="22">ML-2026</text>
+  <text class="lbl" x="190" y="318">GATE</text><text class="val" x="190" y="348" font-size="22">PhD</text>
+  <text class="lbl" x="310" y="318">BAGGAGE</text><text class="val" x="310" y="348" font-size="22">PyTorch · Pandas · ROS</text>
+  <text class="lbl" x="40" y="382">CODE</text>
+  <text class="val" x="40" y="408" font-size="18" fill="#334155" style="font-weight:700">Python · C · C++ · Rust · Java</text>
+
+  <!-- stamp -->
+  <g class="stamp"><rect x="672" y="96" width="150" height="54" rx="8" fill="none" stroke="#16a34a" stroke-width="3"/><text class="mono" x="747" y="131" font-size="21" font-weight="800" fill="#16a34a" text-anchor="middle" letter-spacing="2">BOARDING</text></g>
+
+  <!-- stub -->
+  <rect x="860" width="340" height="430" fill="#0f172a"/>
+  <rect x="860" width="340" height="74" fill="#1e293b"/>
+  <text class="mono" x="900" y="45" font-size="13" letter-spacing="4" fill="#94a3b8">STUB</text>
+  <line x1="860" y1="0" x2="860" y2="430" stroke="#94a3b8" stroke-dasharray="6 8" stroke-width="2"/>
+  <text class="lbl" x="900" y="116" fill="#64748b">PASSENGER</text>
+  <text class="val" x="900" y="148" font-size="26" fill="#fff" style="fill:#fff">MORIN / LEO</text>
+  <text class="lbl" x="900" y="190">FROM → TO</text>
+  <text class="val" x="900" y="218" font-size="20" style="fill:#7dd3fc">MASTER'S → PHD</text>
+  <text class="lbl" x="900" y="256">SEAT</text>
+  <text class="val" x="900" y="284" font-size="20" style="fill:#fff">1A · ROBOTICS</text>
+  <rect x="890" y="308" width="250" height="82" rx="6" fill="#f8fafc"/>
+  <rect x="900" y="318" width="2" height="62" fill="#0f172a"/><rect x="906" y="318" width="6" height="62" fill="#0f172a"/><rect x="914" y="318" width="3" height="62" fill="#0f172a"/><rect x="921" y="318" width="4" height="62" fill="#0f172a"/><rect x="929" y="318" width="6" height="62" fill="#0f172a"/><rect x="937" y="318" width="6" height="62" fill="#0f172a"/><rect x="945" y="318" width="4" height="62" fill="#0f172a"/><rect x="952" y="318" width="6" height="62" fill="#0f172a"/><rect x="960" y="318" width="2" height="62" fill="#0f172a"/><rect x="966" y="318" width="4" height="62" fill="#0f172a"/><rect x="974" y="318" width="6" height="62" fill="#0f172a"/><rect x="983" y="318" width="4" height="62" fill="#0f172a"/><rect x="991" y="318" width="2" height="62" fill="#0f172a"/><rect x="995" y="318" width="2" height="62" fill="#0f172a"/><rect x="1001" y="318" width="4" height="62" fill="#0f172a"/><rect x="1009" y="318" width="2" height="62" fill="#0f172a"/><rect x="1015" y="318" width="2" height="62" fill="#0f172a"/><rect x="1019" y="318" width="6" height="62" fill="#0f172a"/><rect x="1027" y="318" width="3" height="62" fill="#0f172a"/><rect x="1032" y="318" width="3" height="62" fill="#0f172a"/><rect x="1038" y="318" width="6" height="62" fill="#0f172a"/><rect x="1048" y="318" width="4" height="62" fill="#0f172a"/><rect x="1056" y="318" width="4" height="62" fill="#0f172a"/><rect x="1063" y="318" width="6" height="62" fill="#0f172a"/><rect x="1072" y="318" width="2" height="62" fill="#0f172a"/><rect x="1077" y="318" width="2" height="62" fill="#0f172a"/><rect x="1081" y="318" width="2" height="62" fill="#0f172a"/><rect x="1086" y="318" width="2" height="62" fill="#0f172a"/><rect x="1091" y="318" width="4" height="62" fill="#0f172a"/><rect x="1099" y="318" width="3" height="62" fill="#0f172a"/><rect x="1105" y="318" width="6" height="62" fill="#0f172a"/><rect x="1114" y="318" width="6" height="62" fill="#0f172a"/><rect x="1123" y="318" width="6" height="62" fill="#0f172a"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="429" rx="26" fill="none" stroke="#cbd5e1" mask="url(#ticket)"/>
+</svg>
