@@ -1,72 +1,97 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1b2a,50:1b263b,100:415a77&text=Leo%20Morin&fontSize=48&fontAlignY=40&desc=AI%20Scientist%20%C2%B7%20Robotics&descAlignY=57&descSize=20&fontColor=ffffff&animation=fadeIn" width="100%" alt="Banner" />
-</p>
+<!--
+  LAYOUT A · BENTO GRID
+  Palette : deep navy + teal + amber (matches assets/hero.svg)
+  Embeds  : custom animated SVG hero, native Mermaid, GitHub alerts, 3D contribution skyline,
+            self-generated metrics card, teal snake. Everything is rendered by GitHub or by your own Actions.
+-->
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=E0E1DD&center=true&vCenter=true&width=650&lines=AI+scientist+%7C+Master%27s+in+AI;On+my+way+to+a+PhD+in+applied+AI+for+robotics" alt="Typing SVG" />
-</p>
+<div align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Leo Morin, AI scientist working on robotics" />
+</div>
 
----
+<br/>
 
-<h3 align="center">Languages</h3>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <sub><b>NOW</b></sub><br/><br/>
+      <b>Master's in AI</b><br/>
+      <sub>Building the foundations: learning, perception and control.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <sub><b>NEXT</b></sub><br/><br/>
+      <b>PhD in applied AI for robotics</b><br/>
+      <sub>Taking models from benchmarks to real hardware.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <sub><b>THIS YEAR</b></sub><br/><br/>
+      <b>PyTorch · Pandas · ROS</b><br/>
+      <sub>The toolbox for learning from robot data.</sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+> [!NOTE]
+> If you work on learning-based robotics, I'd be glad to talk. Email is the fastest way to reach me.
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## Toolbox
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <sub><b>LANGUAGES</b></sub><br/><br/>
+      <img src="https://skillicons.dev/icons?i=python,c,cpp,rust,java&theme=dark" alt="Python, C, C++, Rust, Java" />
+    </td>
+    <td width="50%" valign="top" align="center">
+      <sub><b>FOCUS</b></sub><br/><br/>
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch,pandas,ros&theme=dark" alt="PyTorch, Pandas, ROS" />
+    </td>
+  </tr>
+</table>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## Activity
+
+<!-- These images are produced by .github/workflows/profile.yml. They appear after the first run. -->
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,rust,java&theme=dark" alt="Languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
+  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution skyline" />
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeoMor1/LeoMor1/output/snake-teal.svg" />
+  <img src="https://raw.githubusercontent.com/LeoMor1/LeoMor1/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake" />
+</picture>
+
+<br/>
+
+<img src="./github-metrics.svg" width="100%" alt="GitHub metrics" />
 
 </div>
 
-<h3 align="center">This Year's Focus</h3>
+<!--
+## Selected work
+Add 3 to 5 projects here once you want them on display: one line each, "what it does + who it's for".
+- **[repo-name](https://github.com/LeoMor1/repo-name)**: one-line description.
+-->
 
-<div align="center">
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch,pandas,ros&theme=dark" alt="This year's focus: PyTorch, Pandas, ROS" />
-
-</div>
-
----
-
-<h3 align="center">Activity</h3>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeoMor1&layout=compact&langs_count=6&hide_border=true&border_radius=14&bg_color=12141a&title_color=ffb21e&text_color=f3f4f6" height="170" alt="Most used languages" />
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=LeoMor1&hide_border=true&border_radius=14&background=12141a&ring=ff5f45&fire=ffb21e&currStreakNum=f3f4f6&sideNums=f3f4f6&currStreakLabel=ffb21e&sideLabels=9aa3b2&dates=5d6573" height="170" alt="Contribution streak" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=LeoMor1&bg_color=12141a&color=f3f4f6&line=ffb21e&point=ff5f45&area=true&area_color=ff5f45&hide_border=true" width="100%" alt="Contribution graph" />
-
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeoMor1/LeoMor1/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeoMor1/LeoMor1/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/LeoMor1/LeoMor1/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake animation" />
-  </picture>
-</div>
-
----
-
-<h3 align="center">Contact</h3>
+<br/>
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leo-morin-1b2476296/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leo.morinjung@gmail.com)
+[![Email](https://img.shields.io/badge/Email-f59e0b?style=for-the-badge&logo=gmail&logoColor=0a1020)](mailto:leo.morinjung@gmail.com)
 
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0d1b2a,50:1b263b,100:415a77&section=footer" width="100%" alt="Footer" />
+<sub>Last updated December 2026</sub>
 
 </div>
